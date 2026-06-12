@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+.venv310
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.idea/
+.vscode/
+
+# Project specific data and large files
+Dataset/
+PredictResults/
+weights/
+plots/
+reports/
+
+# OS generated files
+.DS_Store
+Thumbs.db
